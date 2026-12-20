@@ -1,0 +1,23 @@
+{
+    "name": "greywin",
+    "version": "1.0.0",
+    "description": "16-bit grey windowing",
+    "filters": [
+        "greywin"
+    ],
+    "help": "This filter turns 16-bit grey pictures into RGB for display, with the rescale and window their source declares (DICOM Modality and VOI LUTs), or the range of the picture.",
+    "support": [
+        "image"
+    ],
+    "sources": "https://github.com/Bevara/greywin",
+    "filter_source": {
+        "greywin": "greywin.c"
+    },
+    "extension": {},
+    "using": ["mm_solver_minimal_1.0.1", "mm_solver_1.0.1", "mm_solver_1.0.2", "mm_solver_1.0.3", "mm_solver_1.0.4", "mm_solver_1.0.5", "mm_solver_1.0.6", "mm_solver_1.0.7", "mm_solver_1.0.8", "mm_solver_1.0.9"],
+    "patents": {
+        "status": "royalty-free",
+        "note": "no codec: arithmetic on pixel values",
+        "checked": "2026-12-19"
+    }
+}
